@@ -23,3 +23,11 @@ iOS redirect URI until a production domain is available.
 Create a public repository named `alloa-website`, push this directory to its
 `main` branch, then configure Pages to deploy from `main` at the repository root.
 The `.nojekyll` file keeps publication strictly static.
+
+Published site: `https://jaimemotta.github.io/alloa-website/`
+
+For Strava registration use:
+
+- Website: `https://jaimemotta.github.io/alloa-website/`
+- Authorization Callback Domain: `jaimemotta.github.io`
+- iOS redirect URI: `alloa://jaimemotta.github.io/strava-callback`
