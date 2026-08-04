@@ -17,10 +17,10 @@ Upload the complete `website` directory to any static host. Both `index.html`
 and `privacy.html` must remain at the site root alongside `styles.css` and
 `favicon.svg`.
 
-For Strava development registration, use the resulting public origin as the
-Website value. The OAuth callback remains separate: use `localhost` as the
-Authorization Callback Domain and `alloa://localhost/strava-callback` as the
-iOS redirect URI until a production domain is available.
+For Strava registration, use the published GitHub Pages origin as the Website
+value and `jaimemotta.github.io` as the Authorization Callback Domain. Strava
+must receive the exact HTTPS callback below; the callback page then returns to
+the installed iOS app through its custom URL scheme.
 
 ### GitHub Pages
 
