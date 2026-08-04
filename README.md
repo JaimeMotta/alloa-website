@@ -34,4 +34,7 @@ For Strava registration use:
 
 - Website: `https://jaimemotta.github.io/alloa-website/`
 - Authorization Callback Domain: `jaimemotta.github.io`
-- iOS redirect URI: `alloa://jaimemotta.github.io/strava-callback`
+- Strava redirect URI:
+  `https://jaimemotta.github.io/alloa-website/strava-callback/`
+- The callback page forwards the untouched OAuth parameters to
+  `alloa://strava-callback` so `ASWebAuthenticationSession` can return to iOS.

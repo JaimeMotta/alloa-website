@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d0e">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Volviendo a ALLÖA…</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="legal-page">
+  <header class="site-header">
+    <a class="brand" href="../index.html">ALLÖA<span>.</span></a>
+  </header>
+  <main class="early-access">
+    <p class="eyebrow">Conexión segura</p>
+    <h1>Volviendo a <em>ALLÖA.</em></h1>
+    <p id="status">Estamos terminando tu conexión con Strava.</p>
+    <a class="button primary" id="continue" href="alloa://strava-callback">Abrir ALLÖA</a>
+  </main>
+  <script>
+    (() => {
+      const destination = `alloa://strava-callback${window.location.search}${window.location.hash}`;
+      const button = document.getElementById("continue");
+      button.href = destination;
+      window.location.replace(destination);
+
+      window.setTimeout(() => {
+        document.getElementById("status").textContent =
+          "Si ALLÖA no se abrió automáticamente, pulsa el botón.";
+      }, 1200);
+    })();
+  </script>
+</body>
+</html>
