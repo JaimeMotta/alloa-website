@@ -3,6 +3,10 @@
 Static landing page and prototype privacy policy. No build step, cookies,
 analytics, external fonts, or third-party JavaScript are used.
 
+The production brand icon is included as `alloa-app-icon-512.png` for social
+previews and touch bookmarks. Source sizes for Strava and iOS live in the parent
+project under `design/app-icon/`.
+
 ## Preview locally
 
 From this directory, run a static HTTP server and open `index.html` through it.
