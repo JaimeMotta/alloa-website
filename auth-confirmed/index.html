@@ -16,8 +16,34 @@
   <main class="early-access">
     <p class="eyebrow">Cuenta protegida</p>
     <h1>Tu correo está <em>confirmado.</em></h1>
-    <p>Ya puedes volver a ALLÖA e iniciar sesión con tu correo y contraseña.</p>
-    <a class="button primary" href="alloa://auth-callback">Abrir ALLÖA</a>
+    <p id="confirmation-message">Estamos regresándote a ALLÖA para continuar con tu perfil.</p>
+    <a class="button primary" id="open-alloa" href="alloa://auth-callback">Continuar en ALLÖA</a>
   </main>
+  <script>
+    (() => {
+      const message = document.getElementById("confirmation-message");
+      const button = document.getElementById("open-alloa");
+      const fragment = window.location.hash.slice(1);
+      const parameters = new URLSearchParams(fragment);
+      const hasSession = parameters.has("access_token") && parameters.has("refresh_token");
+      const error = parameters.get("error_description") || parameters.get("error");
+
+      if (error) {
+        message.textContent = "No pudimos confirmar este enlace. Solicita uno nuevo desde ALLÖA.";
+        button.textContent = "Volver a ALLÖA";
+        return;
+      }
+
+      if (!hasSession) {
+        message.textContent = "Vuelve a ALLÖA para continuar. Si la cuenta no aparece confirmada, solicita un enlace nuevo.";
+        return;
+      }
+
+      const callback = `alloa://auth-callback#${parameters.toString()}`;
+      button.href = callback;
+      window.history.replaceState(null, "", window.location.pathname + window.location.search);
+      window.setTimeout(() => window.location.assign(callback), 350);
+    })();
+  </script>
 </body>
 </html>
