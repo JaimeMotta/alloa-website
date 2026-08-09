@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090d0e">
   <meta name="robots" content="noindex, nofollow">
-  <title>Correo confirmado · ALLÖA</title>
+  <title>Cuenta protegida · ALLÖA</title>
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../styles.css">
 </head>
@@ -27,6 +27,7 @@
       const parameters = new URLSearchParams(fragment);
       const hasSession = parameters.has("access_token") && parameters.has("refresh_token");
       const error = parameters.get("error_description") || parameters.get("error");
+      const type = parameters.get("type");
 
       if (error) {
         message.textContent = "No pudimos confirmar este enlace. Solicita uno nuevo desde ALLÖA.";
@@ -37,6 +38,16 @@
       if (!hasSession) {
         message.textContent = "Vuelve a ALLÖA para continuar. Si la cuenta no aparece confirmada, solicita un enlace nuevo.";
         return;
+      }
+
+      if (type === "recovery") {
+        document.querySelector("h1").textContent = "Crea una contraseña nueva.";
+        message.textContent = "Estamos regresándote a ALLÖA para terminar la recuperación de forma segura.";
+        button.textContent = "Crear contraseña en ALLÖA";
+      } else if (type === "email_change") {
+        document.querySelector("h1").textContent = "Confirmación recibida.";
+        message.textContent = "Regresa a ALLÖA. Si falta confirmar la otra dirección, la app te lo indicará.";
+        button.textContent = "Continuar en ALLÖA";
       }
 
       const callback = `alloa://auth-callback#${parameters.toString()}`;
