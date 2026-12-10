@@ -20,7 +20,7 @@
     <div class="legal-heading">
       <p class="eyebrow"><span></span> Transparencia desde el principio</p>
       <h1>Política de<br><em>privacidad.</em></h1>
-      <p>Vigente desde el 3 de agosto de 2026 · Prototipo privado</p>
+      <p>Vigente desde el 10 de diciembre de 2026 · Prototipo privado</p>
     </div>
 
     <article class="legal-content">
@@ -40,10 +40,16 @@
       <section>
         <h2>4. Strava</h2>
         <p>Si decides conectar Strava, se solicitarán permisos para leer tu perfil básico y tus actividades, incluidas actividades privadas únicamente cuando autorices expresamente el alcance correspondiente. Strava te mostrará los permisos solicitados antes de autorizar.</p>
-        <p>Puedes revocar el acceso desde la configuración de aplicaciones conectadas de Strava. Una implementación de producción almacenará los tokens de conexión cifrados en el servidor y nunca dentro de la aplicación móvil.</p>
+        <p>Puedes revocar el acceso desde la configuración de aplicaciones conectadas de Strava. Los tokens de conexión se almacenan cifrados en el servidor y no dentro de la aplicación móvil.</p>
       </section>
       <section>
-        <h2>5. Cómo usamos la información</h2>
+        <h2>5. Garmin y Wahoo</h2>
+        <p>ALLÖA está preparando conexiones opcionales con Garmin y Wahoo. La publicación en Wahoo se prueba en Sandbox; Garmin aún no está conectada. Si decides conectar una cuenta, la plataforma te mostrará los permisos antes de autorizar. ALLÖA enviará los entrenamientos futuros que aceptes y podrá recibir actividades completadas para mostrar progreso, relacionarlas con el plan y ajustar sesiones futuras.</p>
+        <p>Los tokens se guardan cifrados en Supabase y no en la app. Supabase aloja el backend y procesa los datos necesarios para la conexión. Los datos de actividad de Garmin se usarán para las funciones de entrenamiento de ALLÖA; no se venderán, usarán para publicidad ni se entregarán a terceros para sus propios fines. Garmin y Wahoo recibirán únicamente los entrenamientos que decidas publicar en sus respectivas plataformas.</p>
+        <p>Los datos de Garmin y la información derivada de ellos no se enviarán a OpenAI ni a otros sistemas de IA para entrenamiento, evaluación o mejora de modelos. Si en el futuro ALLÖA ofrece análisis de Garmin mediante IA, requerirá una autorización separada, explícita y revocable antes de compartir esos datos.</p>
+      </section>
+      <section>
+        <h2>6. Cómo usamos la información</h2>
         <ul>
           <li>Crear y presentar un plan de entrenamiento personalizado.</li>
           <li>Mostrar actividades completadas y tendencias relevantes.</li>
@@ -54,28 +60,28 @@
         <p>ALLÖA es una herramienta de fitness y bienestar. No diagnostica enfermedades o lesiones ni sustituye atención médica profesional.</p>
       </section>
       <section>
-        <h2>6. Compartición y venta</h2>
-        <p>No vendemos información personal, de salud o de actividad. No utilizamos estos datos para publicidad conductual. Una futura función que necesite enviar información a un proveedor externo deberá explicarlo antes y limitar los datos a lo necesario.</p>
+        <h2>7. Compartición y venta</h2>
+        <p>No vendemos información personal, de salud o de actividad. No utilizamos estos datos para publicidad conductual. Supabase proporciona autenticación y servicios de backend. La función opcional Coach utiliza OpenAI para procesar la consulta y el contexto limitado que se le envía, que puede incluir resúmenes de entrenamiento de fuentes distintas de Garmin. OpenAI no recibe datos de Garmin ni datos derivados de ellos. Una nueva conexión externa solicitará tu autorización y limitará los datos a lo necesario.</p>
       </section>
       <section>
-        <h2>7. Conservación y seguridad</h2>
+        <h2>8. Conservación y seguridad</h2>
         <p>Durante el prototipo conservamos sólo la información necesaria para probar la experiencia. Aplicamos minimización de datos y separación de secretos. Antes de una versión pública definiremos periodos de retención, cifrado del backend, exportación y eliminación de cuenta.</p>
       </section>
       <section>
-        <h2>8. Tus controles</h2>
-        <p>Puedes no conectar una integración, revocar permisos desde Apple Health o Strava y dejar de utilizar el prototipo. Los participantes pueden solicitar corrección o eliminación de sus datos a través del canal por el que recibieron acceso al piloto.</p>
+        <h2>9. Tus controles</h2>
+        <p>Puedes no conectar una integración o revocar permisos desde Apple Health, Strava, Garmin Connect o Wahoo. Puedes pedir acceso, copia exportable, corrección o eliminación de los datos que ALLÖA conserva, así como retirar tu consentimiento para procesarlos, escribiendo a jaaimerm.16@gmail.com. También puedes solicitar la desconexión y eliminación de tokens; retirar el consentimiento detendrá nuevas importaciones, aunque no elimina datos que ya hayas compartido con Garmin o Wahoo en sus propias cuentas.</p>
       </section>
       <section>
-        <h2>9. Menores</h2>
+        <h2>10. Menores</h2>
         <p>El prototipo no está dirigido a menores de 18 años y no busca recopilar intencionalmente información de menores.</p>
       </section>
       <section>
-        <h2>10. Cambios</h2>
+        <h2>11. Cambios</h2>
         <p>Actualizaremos esta política conforme evolucione el producto. La fecha de vigencia visible al inicio indicará la revisión más reciente.</p>
       </section>
       <section>
-        <h2>11. Contacto</h2>
-        <p>Mientras ALLÖA permanezca como piloto privado, las solicitudes de privacidad se atenderán mediante el mismo canal utilizado para invitar al participante.</p>
+        <h2>12. Contacto</h2>
+        <p>Jaime Rodriguez Motta atiende solicitudes de privacidad de ALLÖA en jaaimerm.16@gmail.com.</p>
       </section>
     </article>
   </main>
